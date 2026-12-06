@@ -54,7 +54,7 @@ python -m pytest
 
 ## Existing Functionality
 
-`GET /health`
+### `GET /health`
 
 Expected response:
 
@@ -62,9 +62,15 @@ Expected response:
 {"status": "ok"}
 ```
 
+### `GET /version`
+
+Expected response:
+
+```json
+{"version": "1"}
+```
+
 ## Assignment
 
-Follow the Lab 1 instructions in CI Learn.
-
-You will use Codex to add a `/version` endpoint, write an automated test, and
-submit your changes through a GitHub Pull Request.
+Follow the Lab 1 instructions in CI Learn and submit your changes through a
+GitHub Pull Request.
